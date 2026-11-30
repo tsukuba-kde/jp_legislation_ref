@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Law Era="Reiwa" Year="1" Num="1" PromulgateMonth="5" PromulgateDay="1" LawType="Act" Lang="ja">
+<LawNum>令和元年法律第一号</LawNum>
+<LawBody>
+<LawTitle>テスト法</LawTitle>
+<MainProvision>
+<Article Num="1">
+<ArticleTitle>第一条</ArticleTitle>
+<Paragraph Num="1"><ParagraphNum/><ParagraphSentence><Sentence Num="1">この法律は、別法（令和元年法律第二号）の特例を定めるものとする。</Sentence></ParagraphSentence></Paragraph>
+</Article>
+<Article Num="2">
+<ArticleTitle>第二条</ArticleTitle>
+<Paragraph Num="1"><ParagraphNum/><ParagraphSentence><Sentence Num="1">前条の規定は、別法第三条第二項及び同法第五条の場合について準用する。</Sentence></ParagraphSentence></Paragraph>
+<Paragraph Num="2"><ParagraphNum>２</ParagraphNum><ParagraphSentence><Sentence Num="1">第一条から前条までの規定は、前項の場合に適用する。</Sentence></ParagraphSentence></Paragraph>
+</Article>
+</MainProvision>
+<SupplProvision>
+<Paragraph Num="1"><ParagraphNum/><ParagraphSentence><Sentence Num="1">この法律は、公布の日から施行する。</Sentence></ParagraphSentence></Paragraph>
+</SupplProvision>
+</LawBody>
+</Law>
